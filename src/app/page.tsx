@@ -295,7 +295,8 @@ export default function Home() {
                 alt="1AI"
                 width={100}
                 height={40}
-                priority
+                loading="eager"
+                fetchPriority="high"
               />
             </a>
 

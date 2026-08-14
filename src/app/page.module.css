@@ -1936,6 +1936,10 @@ a:hover .arrow {
     width: 5.25rem;
   }
 
+  .brand img {
+    height: auto;
+  }
+
   .navigation {
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
