@@ -10,7 +10,7 @@ const inter = Inter({
 
 const title = "1AI | AI로 일하는 회사를 설계합니다";
 const description =
-  "1AI는 전략, 업무, 지식, 시스템, 사람과 에이전트 운영을 연결해 기업의 AI 전환 운영 모델을 설계합니다.";
+  "1AI는 비즈니스 병목에서 시작해 업무·에이전트·역량 시스템을 연결하고, 에이전트 실행과 사람의 책임이 조화를 이루는 AI 네이티브 운영모델을 설계합니다.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://1ailab.com"),

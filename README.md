@@ -1,6 +1,19 @@
 # 1AI Homepage
 
-1AI의 공식 회사 홈페이지입니다. AI 전환을 도구 도입이 아닌 운영 모델 재설계로 설명하는 한국어 중심의 단일 페이지로 구성되어 있습니다.
+1AI의 공식 회사 홈페이지입니다. AI 전환을 도구 도입이 아닌 에이전트 실행 중심의 운영모델 재설계로 설명하는 한국어 중심의 단일 페이지입니다.
+
+## v2 콘텐츠 전략
+
+홈페이지는 비즈니스 병목에서 출발해 다음 구조를 하나의 연속된 운영 이야기로 설명합니다.
+
+- AI Adoption에서 AI-native Operating Model까지의 성숙도와 1AI의 집중 영역
+- Work System, Agent System, Capability System을 통합하는 1AI Agentic Operating Model
+- 병목 발견부터 시스템 축적까지 이어지는 다섯 운영 루프
+- 회사별 맥락, 스킬, 에이전트, 평가·통제와 실제 업무를 연결하는 Agent Harness
+- 활동량이 아닌 비즈니스 영향, 처리·의사결정 시간, 제약 자원당 산출, 품질·예외, 통제된 자율성을 보는 측정 체계
+- AX 운영 진단부터 Embedded AX Office까지 이어지는 공개 가능한 협업 방식
+
+에이전트는 반복 가능한 업무를 실행하고, 사람은 방향·기준·예외·책임을 맡는다는 운영 원칙을 중심에 둡니다. 고객명, 로고, 성과 수치, 파트너 지위, 기간 또는 사례를 임의로 주장하지 않습니다.
 
 ## 로컬 실행
 
@@ -18,6 +31,7 @@ npm run dev
 - 디자인 시스템: [1AI Deep Signal](https://1ailab.github.io/1ai-design/)
 - 핵심 컬러, 타이포그래피, 간격, 모션 원칙은 Deep Signal 토큰을 따릅니다.
 - `public/1ai-logo.svg`, `public/1ai-logo-light.svg`, `public/favicon.svg`는 승인된 공식 자산입니다. 원본을 수정하지 않습니다.
+- 페이지는 Server Component와 CSS Modules만 사용하며 별도 런타임 의존성이나 클라이언트 컴포넌트를 추가하지 않습니다.
 
 ## 품질 확인
 
