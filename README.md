@@ -44,4 +44,4 @@ npm run build
 
 ## 배포
 
-Next.js App Router 애플리케이션으로, Node.js 기반 Next.js 호스팅 환경에 배포할 수 있습니다. 프로덕션 도메인은 `https://1ailab.com`으로 메타데이터와 검색 엔진 파일에 설정되어 있습니다. 배포 전 실제 도메인의 DNS, HTTPS, 캐시 정책과 `hello@1ailab.com` 메일 수신 상태를 확인하세요.
+Next.js App Router 애플리케이션으로, Node.js 기반 Next.js 호스팅 환경에 배포할 수 있습니다. 프로덕션 도메인은 `https://1ailab.com`으로 메타데이터와 검색 엔진 파일에 설정되어 있습니다. 배포 전 실제 도메인의 DNS, HTTPS, 캐시 정책과 `hi@1ailab.com` 메일 수신 상태를 확인하세요.

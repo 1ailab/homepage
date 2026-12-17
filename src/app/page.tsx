@@ -781,8 +781,8 @@ export default function Home() {
                   <br />
                   현재의 과제와 운영 환경을 간단히 보내주세요.
                 </p>
-                <a className={styles.contactAction} href="mailto:hello@1ailab.com">
-                  <span>hello@1ailab.com</span>
+                <a className={styles.contactAction} href="mailto:hi@1ailab.com">
+                  <span>hi@1ailab.com</span>
                   <Arrow />
                 </a>
               </div>
@@ -812,7 +812,7 @@ export default function Home() {
 
             <div className={styles.footerColumn}>
               <p>CONNECT</p>
-              <a href="mailto:hello@1ailab.com">hello@1ailab.com</a>
+              <a href="mailto:hi@1ailab.com">hi@1ailab.com</a>
               <a
                 href="https://1ailab.github.io/1ai-design/"
                 target="_blank"
