@@ -99,6 +99,33 @@
   transform: scaleX(1);
 }
 
+.navigation {
+  margin-left: auto;
+}
+
+.languageSwitch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.5rem;
+  margin-left: clamp(1rem, 2.35vw, 2.25rem);
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--border-dark);
+  color: var(--text-muted-dark);
+  font-family: var(--font-mono);
+  font-size: 0.65625rem;
+  letter-spacing: 0.07em;
+  transition:
+    color var(--duration-fast) ease,
+    border-color var(--duration-fast) ease;
+}
+
+.languageSwitch:hover,
+.languageSwitch:focus-visible {
+  border-color: var(--signal-cyan);
+  color: var(--text-on-dark);
+}
+
 .hero {
   position: relative;
   min-height: calc(100svh - 4.75rem);
@@ -1938,6 +1965,12 @@ a:hover .arrow {
 
   .brand img {
     height: auto;
+  }
+
+  .languageSwitch {
+    order: 1;
+    margin-left: auto;
+    font-size: 0.59375rem;
   }
 
   .navigation {
