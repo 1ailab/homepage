@@ -11,7 +11,7 @@ export const en: SiteContent = {
   },
   languageSwitch: {
     label: "KO",
-    href: "/",
+    href: "/?lang=ko",
     hrefLang: "ko",
     ariaLabel: "한국어 버전",
   },

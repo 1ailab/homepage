@@ -20,6 +20,9 @@
 - `/`는 한국어, `/en`은 영어 페이지입니다. 두 페이지는 같은 컴포넌트(`src/app/_components/home-page.tsx`)를 사용합니다.
 - 문구는 `src/app/_i18n/ko.ts`, `src/app/_i18n/en.ts`에 있습니다. 문구를 바꿀 때는 두 파일을 함께 수정합니다.
 - 각 언어는 route group(`(ko)`, `(en)`)의 root layout에서 `html lang`과 hreflang 메타데이터를 따로 설정합니다.
+- `src/proxy.ts`가 `/` 방문자의 브라우저 언어(`Accept-Language`)를 보고, 한국어보다 다른 언어를 우선하는 방문자를 `/en`으로 보냅니다. `/en`은 자동으로 이동시키지 않습니다.
+- 헤더의 EN/KO 전환과 푸터 링크는 `?lang=en`/`?lang=ko`를 붙여 이동하고, 이 선택을 `site-lang` 쿠키(1년)에 저장합니다. 쿠키가 있으면 브라우저 언어보다 우선합니다.
+- 검색엔진과 링크 미리보기 봇은 자동 이동 없이 요청한 페이지를 그대로 받습니다. 두 언어는 hreflang(ko, en, x-default)으로 연결되어 있습니다.
 
 ## 로컬 실행
 

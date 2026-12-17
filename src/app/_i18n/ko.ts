@@ -281,7 +281,7 @@ export const ko: SiteContent = {
   },
   languageSwitch: {
     label: "EN",
-    href: "/en",
+    href: "/en?lang=en",
     hrefLang: "en",
     ariaLabel: "English version",
   },

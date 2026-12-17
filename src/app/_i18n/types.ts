@@ -12,7 +12,7 @@ export type SiteContent = {
   };
   languageSwitch: {
     label: string;
-    href: "/" | "/en";
+    href: "/?lang=ko" | "/en?lang=en";
     hrefLang: Locale;
     ariaLabel: string;
   };
